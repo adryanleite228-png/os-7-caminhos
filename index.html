@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101a36">
+<title>Os 7 Caminhos | Uma jornada de transformação</title>
+<style>
+:root{--night:#101a36;--deep:#18264b;--gold:#e9c978;--pale:#fff8e8;--muted:#c8d2e8;--glass:rgba(255,255,255,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% 0%,#344b7c 0,#19294f 38%,#0c142b 100%);color:#fff;font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:53px 53px;mask-image:linear-gradient(to bottom,black,transparent 75%)}
+header{position:relative;text-align:center;padding:72px 20px 52px;overflow:hidden}header:after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:#f5d98a;filter:blur(100px);opacity:.16;top:-260px;left:calc(50% - 210px)}
+.symbol{font-size:40px;color:var(--gold);text-shadow:0 0 25px #f5dc9c}h1{font-size:clamp(2.5rem,8vw,5rem);letter-spacing:.13em;margin:8px 0;color:#fff8e8;font-weight:400} .tag{letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font:12px Arial,sans-serif}.intro{max-width:650px;margin:20px auto 0;color:#e0e7f4;font-size:1.08rem}
+nav{position:sticky;top:0;z-index:5;display:flex;justify-content:center;gap:24px;padding:13px;background:rgba(12,20,43,.83);backdrop-filter:blur(14px);border-block:1px solid #ffffff18}nav a{color:#f7e9c5;text-decoration:none;font:13px Arial,sans-serif}nav a:hover{color:#fff}
+main{width:min(1050px,92%);margin:auto}.section-title{text-align:center;margin:55px 0 25px}.section-title h2{font-size:2rem;font-weight:400;margin:0;color:#fff4d9}.section-title p{color:var(--muted);margin:6px 0}
+.quote{max-width:800px;margin:30px auto;padding:25px;text-align:center;border-block:1px solid #e9c97866;color:#fff4d9;font-size:1.25rem;font-style:italic}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:15px}.card{background:var(--glass);border:1px solid #ffffff20;border-radius:18px;padding:22px;backdrop-filter:blur(10px);transition:.2s}.card:hover{transform:translateY(-3px);border-color:#e9c97888}.number{color:var(--gold);font:12px Arial,sans-serif;letter-spacing:.16em}.card h3{font-size:1.35rem;font-weight:400;margin:7px 0 2px}.virtue{color:var(--gold);font:13px Arial,sans-serif}.card p{color:#d5deef;font-size:.94rem}.card button,.action{border:1px solid #e9c97888;background:#e9c978;color:#18213b;border-radius:30px;padding:10px 16px;cursor:pointer;font-weight:bold}.card button:hover,.action:hover{background:#fff0c6}
+.panel{background:linear-gradient(135deg,#ffffff14,#ffffff08);border:1px solid #ffffff24;border-radius:22px;padding:25px;margin:25px 0}.panel h3{margin-top:0;font-size:1.5rem;font-weight:400;color:#fff1cf}.progress-track{height:10px;background:#ffffff20;border-radius:20px;overflow:hidden}.progress-fill{height:100%;width:0;background:linear-gradient(90deg,#d8b65f,#fff0b9);transition:width .3s}.small{color:var(--muted);font:13px Arial,sans-serif}.task{display:flex;gap:12px;align-items:flex-start;margin:13px 0;color:#e5eaf4}.task input{accent-color:#e9c978;margin-top:6px;transform:scale(1.15)}
+textarea{width:100%;min-height:110px;background:#0d1730aa;border:1px solid #ffffff30;border-radius:12px;padding:14px;color:white;font:15px Georgia;resize:vertical}textarea::placeholder{color:#9eacc8}.reflection{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+footer{text-align:center;padding:45px 20px 55px;color:#b9c5dc;font:13px Arial,sans-serif}footer .star{color:var(--gold);font-size:22px}
+.note{font:12px Arial,sans-serif;color:#b9c5dc;margin-top:12px}
+@media(max-width:600px){nav{gap:14px}nav a{font-size:11px}.reflection{grid-template-columns:1fr}header{padding-top:55px}}
+</style>
+</head>
+<body>
+<header id="inicio">
+  <div class="symbol">✧</div>
+  <div class="tag">Uma jornada de transformação</div>
+  <h1>OS 7 CAMINHOS</h1>
+  <div class="tag">Da tentação à virtude · Do impulso à escolha</div>
+  <p class="intro">Uma jornada de autoconhecimento, fé e crescimento. Não buscamos pessoas perfeitas, mas pessoas dispostas a reconhecer, aprender e recomeçar.</p>
+</header>
+<nav><a href="#caminhos">OS CAMINHOS</a><a href="#jornada">MINHA JORNADA</a><a href="#reflexao">REFLEXÃO</a></nav>
+<main>
+  <div class="quote">“A mudança não começa quando nunca mais caímos. Começa quando escolhemos nos levantar com mais consciência.”</div>
+  <section id="caminhos">
+    <div class="section-title"><h2>Os sete caminhos</h2><p>Conheça o desafio e pratique a virtude correspondente.</p></div>
+    <div class="grid">
+      <article class="card"><div class="number">CAMINHO 01</div><h3>Soberba</h3><div class="virtue">✧ Humildade</div><p>Reconheça seus limites, escute com abertura e tenha coragem para admitir quando erra.</p><button onclick="choose('Humildade','Hoje, escute alguém até o fim antes de responder. Se errar, reconheça sem procurar desculpas.')">Praticar hoje</button></article>
+      <article class="card"><div class="number">CAMINHO 02</div><h3>Avareza</h3><div class="virtue">✧ Generosidade</div><p>Exercite o desapego e descubra que tempo, atenção e cuidado também podem ser compartilhados.</p><button onclick="choose('Generosidade','Ofereça ajuda ou compartilhe algo de coração, sem esperar recompensa.')">Praticar hoje</button></article>
+      <article class="card"><div class="number">CAMINHO 03</div><h3>Luxúria</h3><div class="virtue">✧ Autocontrole e respeito</div><p>Perceba seus desejos sem se tornar refém deles. Respeite a si mesmo e às outras pessoas.</p><button onclick="choose('Autocontrole','Quando surgir um impulso, faça uma pausa, respire e escolha uma atitude alinhada aos seus valores.')">Praticar hoje</button></article>
+      <article class="card"><div class="number">CAMINHO 04</div><h3>Inveja</h3><div class="virtue">✧ Gratidão</div><p>Transforme a comparação em inspiração. A conquista de outra pessoa não diminui seu valor.</p><button onclick="choose('Gratidão','Anote três coisas que você valoriza na sua vida e reconheça uma qualidade em alguém.')">Praticar hoje</button></article>
+      <article class="card"><div class="number">CAMINHO 05</div><h3>Gula</h3><div class="virtue">✧ Temperança</div><p>Busque equilíbrio nos prazeres e nas escolhas, sem transformar comida ou corpo em motivo de culpa.</p><button onclick="choose('Temperança','Faça uma pausa e perceba do que você realmente precisa neste momento.')">Praticar hoje</button></article>
+      <article class="card"><div class="number">CAMINHO 06</div><h3>Ira</h3><div class="virtue">✧ Paciência</div><p>Reconheça a raiva sem deixar que ela decida por você. Firmeza e respeito podem caminhar juntos.</p><button onclick="choose('Paciência','Antes de reagir a algo que irrita você, respire e espere alguns instantes.')">Praticar hoje</button></article>
+      <article class="card"><div class="number">CAMINHO 07</div><h3>Preguiça</h3><div class="virtue">✧ Diligência</div><p>Comece pequeno. Disciplina não é fazer tudo, mas dar o próximo passo possível.</p><button onclick="choose('Diligência','Escolha uma tarefa importante e trabalhe nela por apenas dez minutos.')">Praticar hoje</button></article>
+    </div>
+  </section>
+  <section id="jornada">
+    <div class="section-title"><h2>Sua jornada</h2><p>Pequenos passos, praticados com constância.</p></div>
+    <div class="panel">
+      <h3 id="selectedTitle">Escolha um caminho para começar</h3>
+      <p id="selectedTask" class="small">Seu desafio aparecerá aqui. Marque quando tiver tentado praticá-lo.</p>
+      <label class="task"><input type="checkbox" id="done" onchange="updateProgress()"> <span>Eu pratiquei ou tentei praticar esta virtude hoje.</span></label>
+      <div class="small" style="display:flex;justify-content:space-between;margin:18px 0 8px"><span>Passos concluídos</span><span id="count">0 de 7</span></div>
+      <div class="progress-track"><div class="progress-fill" id="bar"></div></div>
+      <p class="note">O progresso fica salvo neste dispositivo. Um dia difícil não apaga o que você já aprendeu.</p>
+    </div>
+  </section>
+  <section id="reflexao">
+    <div class="section-title"><h2>Um momento de reflexão</h2><p>Escreva com honestidade. Este espaço é seu.</p></div>
+    <div class="panel">
+      <div class="reflection">
+        <div><label for="today">O que fiz bem hoje?</label><textarea id="today" placeholder="Uma atitude, escolha ou pequeno avanço..."></textarea></div>
+        <div><label for="tomorrow">O que quero fazer diferente amanhã?</label><textarea id="tomorrow" placeholder="Uma mudança possível, sem exigir perfeição..."></textarea></div>
+      </div>
+      <button class="action" style="margin-top:15px" onclick="saveNotes()">Salvar reflexão</button>
+      <span id="saved" class="small" aria-live="polite"></span>
+      <p class="note">Suas anotações são guardadas apenas neste navegador. Evite escrever informações pessoais sensíveis.</p>
+    </div>
+  </section>
+  <div class="quote">“Que a fé inspire, que a razão oriente e que a compaixão acompanhe cada recomeço.”</div>
+</main>
+<footer><div class="star">✧</div><p>OS 7 CAMINHOS</p><p>Não é sobre nunca errar. É sobre aprender a escolher melhor.</p><p>Conteúdo educativo e de reflexão. Não substitui apoio psicológico ou orientação profissional.</p></footer>
+<script>
+const virtues=['Humildade','Generosidade','Autocontrole','Gratidão','Temperança','Paciência','Diligência'];
+let completed=JSON.parse(localStorage.getItem('caminhosCompleted')||'[]');
+let active=-1;
+function choose(name,task){document.getElementById('selectedTitle').textContent='Virtude: '+name;document.getElementById('selectedTask').textContent=task;active=virtues.indexOf(name);document.getElementById('done').checked=completed.includes(active);document.getElementById('jornada').scrollIntoView({behavior:'smooth'});}
+function updateProgress(){if(active<0)return;const box=document.getElementById('done');if(box.checked&&!completed.includes(active))completed.push(active);if(!box.checked)completed=completed.filter(x=>x!==active);localStorage.setItem('caminhosCompleted',JSON.stringify(completed));render();}
+function render(){document.getElementById('count').textContent=completed.length+' de 7';document.getElementById('bar').style.width=(completed.length/7*100)+'%';}
+function saveNotes(){localStorage.setItem('caminhosToday',document.getElementById('today').value);localStorage.setItem('caminhosTomorrow',document.getElementById('tomorrow').value);document.getElementById('saved').textContent='  Reflexão salva neste dispositivo.';}
+document.getElementById('today').value=localStorage.getItem('caminhosToday')||'';
+document.getElementById('tomorrow').value=localStorage.getItem('caminhosTomorrow')||'';
+render();
+</script>
+</body>
+</html>
